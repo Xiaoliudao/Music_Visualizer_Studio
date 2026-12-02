@@ -1,0 +1,17 @@
+.settings-about {display:flex;gap:12px;align-items:center;border-bottom:1px solid #563d35;padding:0 0 12px}
+.settings-about img {width:42px;height:42px}
+.settings-about strong,.settings-about small {display:block}
+.settings-about small {color:#c9a796;margin-top:3px}
+.settings-options {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;border:1px solid #62483d;border-radius:7px;padding:10px 12px;margin:0}
+.settings-options legend {padding:0 5px;color:#f0c3aa;font-size:13px}
+.settings-details {border:1px solid #62483d;border-radius:7px;padding:9px 12px}
+.settings-details summary {font-size:14px;cursor:pointer;color:#f0c3aa}
+.settings-details > label,.settings-details > p,.settings-details > dl,.settings-details > .button {margin-top:9px}
+.settings-details .library-actions {flex-wrap:wrap}
+.settings-metrics {display:grid;grid-template-columns:minmax(110px,auto) 1fr;gap:5px 13px;font-size:12px}
+.settings-metrics dt {color:#bb9b8e}
+.settings-metrics dd {margin:0;overflow-wrap:anywhere}
+.export-destination,.history-destination {overflow-wrap:anywhere;color:#c8a491;font-size:12px}
+.history-actions {display:flex;gap:7px;flex-wrap:wrap;align-items:center}
+.history-actions .button {padding:4px 7px;font-size:11px}
+@media(max-width:460px){.settings-options{grid-template-columns:1fr}.settings-metrics{grid-template-columns:1fr}}

@@ -1,0 +1,10 @@
+Music Visualizer Studio v1.5.1
+
+1. 安装 Node.js 22.18 或更新版本和 npm，安装 Microsoft Edge 或 Chrome。
+2. 安装 Windows FFmpeg，将 ffmpeg.exe 放在 tools\ffmpeg\ 下，或将 FFmpeg 加入 PATH。
+3. 解压到可写目录，双击 start.bat。首次需要访问 npm 注册表以安装锁定依赖并构建界面。
+4. 如果 5178 端口已被占用，在 PowerShell 中运行 .\start.bat --port 5179。
+5. 使用「软件设置 → 退出工作台」关闭本地服务。
+
+项目首页可以为空。可以立即新建工程、使用内置模板或导入自己的 ZIP。
+AI 识别是可选功能。安装说明、数据目录和故障排查见 README.md。

@@ -1,0 +1,41 @@
+{
+  "name": "music-visualizer-studio",
+  "version": "2.0.0-rc.1",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "vite",
+    "start": "node scripts/launch.mjs",
+    "check": "tsc --noEmit",
+    "build": "vite build",
+    "analyze": "node scripts/analyze.mjs",
+    "render": "node scripts/render.mjs",
+    "subtitles": "node scripts/render.mjs --layer srt",
+    "desktop:dev": "node scripts/launch.mjs --dev",
+    "package:win": "node scripts/package-desktop.mjs",
+    "release:prepare": "node scripts/prepare-source.mjs"
+  },
+  "dependencies": {
+    "@remotion/bundler": "^4.0.0",
+    "@remotion/player": "^4.0.0",
+    "@remotion/renderer": "^4.0.0",
+    "@remotion/web-renderer": "4.0.547",
+    "client-zip": "2.5.1",
+    "esbuild": "0.28.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "^4.0.0",
+    "yauzl": "3.4.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "electron": "45.5.0",
+    "electron-builder": "26.18.1",
+    "typescript": "^5.9.0",
+    "vite": "^7.0.0"
+  }
+}

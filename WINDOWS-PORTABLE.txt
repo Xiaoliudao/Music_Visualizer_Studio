@@ -1,0 +1,18 @@
+Music Visualizer Studio — Windows x64 portable release candidate
+
+1. Verify the ZIP with SHA256SUMS.txt.
+2. Extract the entire folder to a location where your account can write files.
+3. Double-click Music Visualizer Studio.exe.
+4. Create a project, import audio, edit and export.
+
+Keep resources and locales next to the EXE. User files are created under data.
+Close the app and let active work finish before moving the folder. Copy data
+when updating the app. Files kept in custom directories stay at those locations.
+
+This candidate is unsigned. Windows might display a reputation warning.
+Administrator privileges are unnecessary for normal use.
+The bundled release candidate is for local verification pending distribution review.
+
+可将 ZIP 完整解压到可写目录，双击 Music Visualizer Studio.exe。
+用户工程、默认导出和设置保存在 data。更新前退出软件并备份 data。
+AI 歌词识别为可选功能，基础编辑和视频导出离线可用。

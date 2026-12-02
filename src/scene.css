@@ -1,0 +1,71 @@
+.mv-stage {
+  position:absolute; width:1920px; height:1080px; transform-origin:0 0; overflow:hidden;
+  color:#fff0da; font-family:"Microsoft YaHei","Yu Gothic",sans-serif;
+}
+.mv-stage * { box-sizing:border-box; }
+.mv-wall { background:#24191e; }
+.mv-landscape { width:100%;height:100%;object-fit:cover;transform-origin:center; }
+.mv-warmth { background:#99482f; }
+.mv-shading { background:linear-gradient(90deg,rgba(33,18,24,.22),rgba(37,19,27,.03) 38%,rgba(30,17,24,.68) 67%,#20131a 100%),
+  linear-gradient(0deg,#150d13,transparent 40%,transparent 73%,rgba(30,18,24,.13)); }
+.mv-glow { background:radial-gradient(ellipse 29% 38% at 75% 52%,rgba(252,145,83,.49),rgba(234,104,66,.16) 46%,transparent 80%),
+  radial-gradient(ellipse 24% 28% at 42% 57%,rgba(232,101,60,.28),transparent 75%); }
+.mv-dust { position:absolute;display:block;background:#ffd2a1;border-radius:100%;box-shadow:0 0 8px #ffbe7a; }
+.mv-disc { position:absolute;border-radius:50%;background:#161314;box-shadow:18px 37px 61px rgba(17,9,13,.62),inset 0 0 1px 1px #67504a; }
+.mv-disc-spin { position:absolute;inset:2px;border-radius:50%;overflow:hidden;background:#1b1718; }
+.mv-disc-grooves { position:absolute;inset:0;border-radius:50%;background:
+  repeating-radial-gradient(circle,#111011 0 1px,#272123 1.25px 2.1px,#171416 2.45px 4px),
+  radial-gradient(circle,transparent 66%,rgba(230,172,140,.25) 69%,transparent 70%); }
+.mv-disc-light { position:absolute;inset:0;border-radius:50%;pointer-events:none;background:
+  conic-gradient(from -18deg,transparent 0deg,rgba(236,166,137,.17) 44deg,rgba(244,198,165,.38) 63deg,rgba(196,131,101,.07) 89deg,transparent 102deg 185deg,rgba(197,144,123,.18) 224deg,rgba(208,156,135,.31) 246deg,transparent 270deg 360deg);
+  mask:radial-gradient(circle,transparent 33%,#000 36%,#000 69%,transparent 70.8%); }
+.mv-disc-label { position:absolute;inset:32%;background:radial-gradient(circle at 26% 22%,#d39672,#a34e49 77%);
+  color:#311e20;border-radius:50%;box-shadow:0 0 0 2px #75433b,inset 0 0 0 3px #b97460, inset 0 0 0 6px #9b5148;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5%;text-align:center; }
+.mv-disc-label span { position:absolute;top:19%;font-family:STSong,SimSun,serif;font-size:20px;max-width:84%;overflow:hidden;white-space:nowrap;text-overflow:ellipsis; }
+.mv-disc-label b { font:36px Georgia,serif; }
+.mv-disc-label small { font:11px Consolas,monospace;letter-spacing:.17em;position:absolute;bottom:19%; }
+.mv-disc-hole { position:absolute;top:49.3%;left:49.3%;width:1.4%;height:1.4%;border-radius:50%;background:#201517;box-shadow:0 0 0 1px #e6a680; }
+.mv-cover { position:absolute;background:#3e2928;box-shadow:0 22px 56px rgba(19,10,15,.64),0 3px 9px #1d1517;
+  overflow:hidden;border:1px solid rgba(255,218,186,.47); }
+.mv-cover img { width:100%;height:100%;object-fit:cover;display:block; }
+.mv-cover-print { position:absolute;inset:0;padding:7%;display:flex;flex-direction:column;justify-content:end;
+  background:linear-gradient(0deg,rgba(38,19,22,.90),rgba(43,23,26,.51) 32%,transparent 59%); }
+.mv-cover-rule { position:absolute;inset:4.2%;border:1px solid rgba(249,219,185,.42);pointer-events:none; }
+.mv-cover-print span { font:4cqw "Yu Gothic",sans-serif;letter-spacing:.15em;color:#ffd5b7; }
+.mv-cover { container-type:inline-size; }
+.mv-cover-print strong { font-family:STSong,SimSun,serif;font-size:11cqw;letter-spacing:.09em;font-weight:400;line-height:1.14;margin-top:1%; }
+.mv-cover-print small { color:#edc5ad;font-size:2.5cqw;letter-spacing:.16em;margin-top:4%; }
+.mv-cover-print small i { display:inline-block;width:10px;height:1px;vertical-align:middle;background:currentColor;margin:0 5px; }
+.mv-frame { position:absolute;inset:51px 63px;border:1px solid rgba(255,224,195,.42);pointer-events:none; }
+.mv-header { position:absolute;top:90px;left:106px;right:106px;display:flex;justify-content:space-between;
+  color:#f0c7a8;font:19px "Bahnschrift","Microsoft YaHei",sans-serif;letter-spacing:.24em; }
+.mv-header i { display:inline-block;width:7px;height:7px;border-radius:50%;background:#ffb288;vertical-align:middle;margin:0 13px 4px 0; }
+.mv-title { position:absolute;left:1048px;top:266px;width:730px;text-shadow:0 5px 26px #26171b; }
+.mv-ja { font:500 32px "Yu Gothic","Microsoft YaHei",sans-serif;letter-spacing:.22em;color:#f8bf9d;overflow-wrap:anywhere; }
+.mv-zh { font:400 137px/1.01 STSong,"Songti SC",SimSun,serif;letter-spacing:.04em;margin:22px 0 28px;overflow-wrap:anywhere; }
+.mv-artist { display:flex;align-items:center;gap:17px;font:400 23px "Microsoft YaHei",sans-serif;letter-spacing:.15em;color:#fae0c9; }
+.mv-artist i { width:34px;height:1px;background:#efaa86; }
+.mv-artist span { font:20px Georgia,serif;color:#f5aa81; }
+.mv-spectrum { position:absolute; }
+.mv-lyrics { position:absolute;width:690px;padding:0 0 0 25px;border-left:1px solid rgba(249,186,152,.72);
+  line-height:1.28;white-space:pre-wrap;text-shadow:0 2px 18px #221318; }
+.mv-lyrics div + div { margin-top:8px;font-size:.61em;letter-spacing:.12em;color:#f0bea3; }
+.mv-transport { position:absolute;left:107px;right:107px;bottom:111px;display:flex;align-items:center;gap:25px;
+  color:#f4d5bd;font:20px Consolas,monospace;letter-spacing:.1em; }
+.mv-progress { position:relative;flex:1;height:1px;background:rgba(244,201,172,.34); }
+.mv-progress div { position:absolute;left:0;top:0;height:1px;background:#ffbd94; }
+.mv-progress i { width:7px;height:7px;border-radius:50%;background:#f7be9a;box-shadow:0 0 15px rgba(255,166,110,.54);
+  display:block;position:absolute;top:50%;transform:translate(-50%,-50%); }
+.mv-vignette { background:radial-gradient(ellipse,transparent 33%,rgba(13,7,16,.72) 100%); }
+.mv-leak { background:radial-gradient(ellipse 16% 100% at -1% 65%,#f07b50,rgba(217,72,48,.39) 40%,transparent 83%),
+  radial-gradient(ellipse 56% 37% at 54% 110%,#dc714f,transparent 72%); }
+.mv-grain { background-repeat:repeat;background-size:256px; }
+
+.mv-spectrum i { position:absolute; display:block; background:currentColor; transform-origin:0 50%; }
+.mv-disc-art { width:100%;height:100%;object-fit:cover;display:block; }
+.mv-original-artist { margin:10px 0 0 51px;color:#f3c2a5;font:400 17px "Microsoft YaHei",sans-serif;letter-spacing:.09em; }
+.mv-wall.empty-media{background:radial-gradient(ellipse at 34% 48%,#674234 0,#352523 44%,#1b1518 86%)}
+.mv-ja,.mv-zh,.mv-original-artist{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.mv-artist{white-space:nowrap;overflow:hidden}
+.mv-custom-text{width:100%;height:100%;overflow:hidden;white-space:pre-wrap;overflow-wrap:anywhere;paint-order:stroke fill}
+.mv-custom-image{width:100%;height:100%;overflow:hidden}
